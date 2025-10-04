@@ -1,0 +1,17 @@
+langchain
+ipykernel
+python-dotenv
+langchain_community
+langchain_ollama
+pypdf
+bs4
+arxiv
+pymupdf
+langchain-text-splitters
+langchain-openai
+faiss-cpu
+ollama
+numpy
+flask
+unstructured
+pdfminer
